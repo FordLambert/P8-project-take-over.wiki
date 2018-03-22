@@ -2,7 +2,6 @@
 
 # Todos, _"What needs to be done ?"_
 
-***
 
 Bienvenue dans la présentation de l'application Todos, dans les prochaines pages nous verrons son but ainsi que les grandes lignes de son fonctionnement. 
 
