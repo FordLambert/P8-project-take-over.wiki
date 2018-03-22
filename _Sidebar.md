@@ -9,7 +9,7 @@
 ***
 
 ### Fonctionnement de l'application
-[- Fonctionnement général](https://github.com/FordLambert/P8-project-take-over/wiki/Fonctionnement-de-l'application)
+[- Fonctionnement général](https://github.com/FordLambert/P8-project-take-over/wiki/Fonctionnement-de-l'application)  
 [- Le Modèle](https://github.com/FordLambert/P8-project-take-over/wiki/Le-Mod%C3%A8le)
 - La vue
 - Le Controlleur
