@@ -3,12 +3,18 @@
 
 ***
 
-
 ### Présentation de l'application
 [- Présentation](https://github.com/FordLambert/P8-project-take-over/wiki/Pr%C3%A9sentation-de-l'application)
 
 ***
 
-
 ### Fonctionnement de l'application
 [- Fonctionnement général](https://github.com/FordLambert/P8-project-take-over/wiki/Fonctionnement-de-l'application)
+- Le Modèle
+- La vue
+- Le Controlleur
+
+***
+
+### Les performances et leur impact
+lien à venir
