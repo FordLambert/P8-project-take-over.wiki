@@ -1,4 +1,12 @@
-# Analyse des performances d'une application concurrente
+# L'importance des performances
+
+Les performances doivent être une préoccupation même dans les premières étapes de développement.  
+Même si notre application n'est pour le moment pas publique, faire en sorte d'avoir un fonctionnement fluide sur des appareils peu performants ou avec une connexion minimale nous permettra d'éviter des blocages ou des ralentissements gênants dans l'hypothèse souhaitable ou l'application rencontrera du succès.  
+Cela évitera de devoir retoucher le code pour l'optimiser afin d'éviter de perdre des utilisateurs déçus.  
+
+Dans ce sens, voici à suivre un audit de performance réalisé sur l'application concurrente pour analyser les choses à ne pas faire lors du développement futur de notre application.
+
+## Analyse des performances d'une application concurrente
 
 En analysant le fonctionnement du site concurrent “todolistme.net”, nous avons pu constater  un certain nombre de problèmes liés au performances.  
 
