@@ -18,4 +18,4 @@
 ***
 
 ### Les performances et leur impact
-lien à venir
+[- Audit de performances](https://github.com/FordLambert/P8-project-take-over/wiki/Audit-de-Performances)
