@@ -25,5 +25,5 @@ Par ailleurs, la vue va cibler certains éléments du Dom (le bouton "clear comp
 |_editItem|modifie un todo en input de manière à permettre la modification du titre par l'utilisateur|
 |_editItemDone|remet un todo à son visuel de base quand l'édition du titre est terminée|
 |_itemId|parse a DOM element's id and return it|
-|_bindItemEditDone||
-|_bindItemEditCancel||
+|_bindItemEditDone|quitte le mode édition si l'on clique en dehors de la zone|
+|_bindItemEditCancel|quitte le mode édition si l'on appuie sur la touche echap|
