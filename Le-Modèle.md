@@ -5,7 +5,7 @@ En l’occurrence, sur cette application, le stockage ne se fait pas grâce à u
 
 Notre Modèle va quand à lui simplement appliquer les demandes du Controlleur sur le stockage avec une suite de méthode assez classique : C.R.U.D. (create, read, update, delete). On peut néanmoins noter en plus la présence d'une méthode ayant pour but de retourner le nombre de todos présents dans le stockage.
 
-## API publique  
+## API 
 ### [model.js](https://github.com/FordLambert/P8-project-take-over/blob/master/step2%20-%20testing/js/model.js)
 
 |méthode|visibilité|description|
