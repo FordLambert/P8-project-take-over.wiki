@@ -7,6 +7,6 @@ Ici, un ensemble de tests (consultables dans le fichier "controllerSpecs.js") à
 - "Est-ce que la Vue se met bien à jour après l'ajout d'un nouveau todo ?"
 - etc
 
-Passé le temps de mise en place de ces tests, cela représente un gain important pour le développement car toutes erreur de fonctionnement sera ainsi "pointée du doigt" par l'outil "Jasmine".  
+Passé le temps de mise en place de ces tests, cela représente un gain important pour le développement car toutes erreur de fonctionnement sera ainsi "pointée du doigt" par l'outil ["Jasmine"](https://jasmine.github.io/setup/nodejs.html).  
 
 Plus l'implémentation des tests se fait tôt, plus leur apport est bénéfique car nous pouvons alors écrire le code pour réaliser les attentes fonctionnelles.
