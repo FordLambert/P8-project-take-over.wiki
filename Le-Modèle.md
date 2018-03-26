@@ -8,23 +8,23 @@ Notre Modèle va quand à lui simplement appliquer les demandes du Controlleur s
 ## API publique  
 ### [model.js](https://github.com/FordLambert/P8-project-take-over/blob/master/step2%20-%20testing/js/model.js)
 
-|méthode|description|
-|-------|-----------|
-|create|créé un todo avec un titre (ex: "Faire des pâtes")|
-|read|retourne un todo grâce à son id|
-|update|met à jour un todos grâce à son id, nécessite également les données à mettre à jour|
-|remove|supprime un todo grâce à son id|
-|removeAll|supprime tout les todos du stockage|
-|getCount|Retourne le nombre de todos actuellement stocké|
+|méthode|visibilité|description|
+|-------|----------|-----------|
+|create|publique|créé un todo avec un titre (ex: "Faire des pâtes")|
+|read|publique|retourne un todo grâce à son id|
+|update|publique|met à jour un todos grâce à son id, nécessite également les données à mettre à jour|
+|remove|publique|supprime un todo grâce à son id|
+|removeAll|publique|supprime tout les todos du stockage|
+|getCount|publique|Retourne le nombre de todos actuellement stocké|
 
 ### [store.js](https://github.com/FordLambert/P8-project-take-over/blob/master/step2%20-%20testing/js/store.js)
 
-|méthode|description|
-|-------|-----------|
-|find|retourne un todo|
-|findAll|retourne la liste des todos actuellement stockée|
-|createRandomId|retourne un id aléatoire à la condition que celui-ci ne soit utilisé par aucun autre todo|
-|save|met à jour un todo selon le data passé en paramètre. Si aucun id n'est précisé un nouveau todo sera créé avec ce data|
-|remove|supprime un todo identifié grâce à son id|
-|drop|supprime le stockage local pour en recréer un nouveau|
+|méthode|visibilité|description|
+|-------|----------|-----------|
+|find|publique|retourne un todo|
+|findAll|publique|retourne la liste des todos actuellement stockée|
+|createRandomId|publique|retourne un id aléatoire à la condition que celui-ci ne soit utilisé par aucun autre todo|
+|save|publique|met à jour un todo selon le data passé en paramètre. Si aucun id n'est précisé un nouveau todo sera créé avec ce data|
+|remove|publique|supprime un todo identifié grâce à son id|
+|drop|publique|supprime le stockage local pour en recréer un nouveau|
 
