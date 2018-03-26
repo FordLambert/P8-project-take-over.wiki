@@ -1,1 +1,1 @@
-Application "Todos" -- Créé par Oscar Godson -- Refactorisée par Christoph Burgmer
+Application "Todos" -- Créé par Oscar Godson -- Reprise par Christoph Burgmer
