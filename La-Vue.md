@@ -14,24 +14,24 @@ Par ailleurs, la vue va cibler certains éléments du Dom (le bouton "clear comp
 ## API publique  
 ### [view.js](https://github.com/FordLambert/P8-project-take-over/blob/master/step2%20-%20testing/js/view.js)
 
-|méthode|description|
-|-------|-----------|
-|bind|lie une liste d’événements (clic, double clic...) à une méthode servant de callback (souvent render) |
-|render|execute la commande passée en paramètre en appelant sa méthode privée correspondante|
-|_removeItem|surprime un todo grâce à son id|
-|_clearCompletedButton|rend visible ou cache le bouton "clear completed"|
-|_setFilter||
-|_elementComplete|selon le status (terminé ou non) du todo, attribue un nom de classe "completed" ou vide|
-|_editItem|modifie un todo en input de manière à permettre la modification du titre par l'utilisateur|
-|_editItemDone|remet un todo à son visuel de base quand l'édition du titre est terminée|
-|_itemId|parse a DOM element's id and return it|
-|_bindItemEditDone|quitte le mode édition si l'on clique en dehors de la zone|
-|_bindItemEditCancel|quitte le mode édition si l'on appuie sur la touche echap|
+|méthode|visibilité|description|
+|-------|----------|-----------|
+|bind|publique|lie une liste d’événements (clic, double clic...) à une méthode servant de callback (souvent render) |
+|render|publique|execute la commande passée en paramètre en appelant sa méthode privée correspondante|
+|_removeItem|privée|surprime un todo grâce à son id|
+|_clearCompletedButton|privée|rend visible ou cache le bouton "clear completed"|
+|_setFilter|privée|sélectionne les éléments du Dom selon le chemin actuel (tous, actifs uniquement, complétés uniquement)|
+|_elementComplete|privée|selon le status (terminé ou non) du todo, attribue un nom de classe "completed" ou vide|
+|_editItem|privée|modifie un todo en input de manière à permettre la modification du titre par l'utilisateur|
+|_editItemDone|privée|remet un todo à son visuel de base quand l'édition du titre est terminée|
+|_itemId|privée|parse a DOM element's id and return it|
+|_bindItemEditDone|privée|quitte le mode édition si l'on clique en dehors de la zone|
+|_bindItemEditCancel|privée|quitte le mode édition si l'on appuie sur la touche echap|
 
 ### [templates.js](https://github.com/FordLambert/P8-project-take-over/blob/master/step2%20-%20testing/js/template.js)
 
-|méthode|description|
-|-------|-----------|
-|show|retourne un ensemble d'éléments HTML sous forme de chaîne de caractère, les balises sont complétées avec le data passé en paramètre (titre, nom de classe...)|
-|itemCounter|retourne la chaîne de caractère "x item(s) left" en conjuguant item correctement selon le nombre de todos actifs|
-|clearCompletedButton|retourne une chaîne de caractères pour le bouton de suppression de todos terminés. Selon le cas (si nous avons des todos complets), la chaîne est soit vide soit contient le texte "clear completed"|
+|méthode|visibilité|description|
+|-------|----------|-----------|
+|show|publique|retourne un ensemble d'éléments HTML sous forme de chaîne de caractère, les balises sont complétées avec le data passé en paramètre (titre, nom de classe...)|
+|itemCounter|publique|retourne la chaîne de caractère "x item(s) left" en conjuguant item correctement selon le nombre de todos actifs|
+|clearCompletedButton|publique|retourne une chaîne de caractères pour le bouton de suppression de todos terminés. Selon le cas (si nous avons des todos complets), la chaîne est soit vide soit contient le texte "clear completed"|
