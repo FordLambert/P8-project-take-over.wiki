@@ -8,7 +8,9 @@ Le modèle MVC consiste en la division de ses fichiers (ici JavaScript) selon le
 Le Modèle s'occupe du stockage des données, la Vue s'occupe de ce qui à un impact visuel pour l'utilisateur et le Controlleur fait le lien entre les deux et organise leurs actions pour faire fonctionner l'application.  
 Ce principe de division des tâches permet, de manière assez simple, d'obtenir un code organisé, lisible et donc plus facilement maintenable.
 
+
 ![mvc-schema](https://i.imgur.com/3sdHgNV.png)
+
 
 Nous avons donc un Modèle "model.js" qui nous permettra de définir les méthodes de création et de mise à jour de nos todos en mémoire (dans "store.js"), une Vue "view.js" qui se chargera de surveiller les événements sur la page (clic sur un bouton, appui sur la touche entrée...), de transmettre ces nouvelles données et (via "templates.js") de modifier le visuel de la page pour l'utilisateur.
 Pour finir, le Contrôleur "controller.js" aura pour rôle de faire le lien entre le modèle et la vue et d'organiser leurs actions pour faire fonctionner l'application.
