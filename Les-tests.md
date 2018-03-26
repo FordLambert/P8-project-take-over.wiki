@@ -2,7 +2,7 @@
 
 Quelque soit l'étape de développement, pour s'assurer que les fonctionnalités ou corrections apportées au code ne viennent pas en "briser" d'autres, avoir des tests unitaires et fonctionnels en place est très important.  
 
-Ici, un ensemble de tests (consultables dans le fichier "controllerSpecs.js") à été mis en place grâce à l'outil "Jasmine", ces tests vont vérifier un ensemble de situations lors du fonctionnement de l'application:  
+Ici, un [ensemble de tests](https://github.com/FordLambert/P8-project-take-over/blob/master/step2%20-%20testing/test/ControllerSpec.js) à été mis en place grâce à l'outil "Jasmine", ces tests vont vérifier un ensemble de situations lors du fonctionnement de l'application:  
 - "Est ce que mon todo est bien supprimé du stockage lorsque je clique sur le bouton de suppression ?"
 - "Est-ce que la Vue se met bien à jour après l'ajout d'un nouveau todo ?"
 - etc
