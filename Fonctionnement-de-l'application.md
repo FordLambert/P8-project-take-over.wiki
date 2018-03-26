@@ -9,7 +9,7 @@ Le Modèle s'occupe du stockage des données, la Vue s'occupe de ce qui à un im
 Ce principe de division des tâches permet, de manière assez simple, d'obtenir un code organisé, lisible et donc plus facilement maintenable.
 
 
-![mvc-schema](https://i.imgur.com/adLAA6h.png)
+![mvc-schema](https://i.imgur.com/IiJtkit.png)
 
 
 Nous avons donc un Modèle ["model.js"](https://github.com/FordLambert/P8-project-take-over/blob/master/step2%20-%20testing/js/model.js) qui nous permettra de définir les méthodes de création et de mise à jour de nos todos en mémoire (dans ["store.js"](https://github.com/FordLambert/P8-project-take-over/blob/master/step2%20-%20testing/js/store.js)), une Vue ["view.js"](https://github.com/FordLambert/P8-project-take-over/blob/master/step2%20-%20testing/js/view.js) qui se chargera de surveiller les événements sur la page (clic sur un bouton, appui sur la touche entrée...), de transmettre ces nouvelles données et (via [templates.js](https://github.com/FordLambert/P8-project-take-over/blob/master/step2%20-%20testing/js/template.js)) de modifier le visuel de la page pour l'utilisateur.
