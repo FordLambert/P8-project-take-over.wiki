@@ -1,7 +1,7 @@
 # Une application de gestion de tâches
 
 "Todos" est une application simple ayant pour objectif l'aide à l'organisation via un système de taches.
-Elle fut initialement créé par Oscar Godson puis fut par la suite refondue par Christoph Burgmer.
+Elle fut initialement créé par Oscar Godson puis fut par la suite reprise par Christoph Burgmer.
 
 L'application vous permet d'ajouter les tâches que vous souhaitez réaliser (les "todos") puis les cocher quand celles-ci ont été complétés. Leur aspect change alors, elle deviennent grisées et barrées tout en laissant lisible le texte de la tâche.
 
