@@ -11,7 +11,7 @@ Pour ceci elle aura à sa disposition un certain nombre de méthodes, rajouter d
 
 Par ailleurs, la vue va cibler certains éléments du Dom (le bouton "clear completed" par exemple) en les associant à des objets auxquels elle à accès (this.$clearCompleted dans ce cas). Elle pourra ensuite créer un système de gestion événementiel souple qui s'adapte facilement à différents événements en ciblant l'objet concerné.
 
-## API publique  
+## API
 ### [view.js](https://github.com/FordLambert/P8-project-take-over/blob/master/step2%20-%20testing/js/view.js)
 
 |méthode|visibilité|description|
