@@ -9,7 +9,7 @@ Le Modèle s'occupe du stockage des données, la Vue s'occupe de ce qui à un im
 Ce principe de division des tâches permet, de manière assez simple, d'obtenir un code organisé, lisible et donc plus facilement maintenable.
 
 
-![mvc-schema](https://i.imgur.com/3sdHgNV.png)
+![mvc-schema](https://i.imgur.com/LqcqbUR.png)
 
 
 Nous avons donc un Modèle "model.js" qui nous permettra de définir les méthodes de création et de mise à jour de nos todos en mémoire (dans "store.js"), une Vue "view.js" qui se chargera de surveiller les événements sur la page (clic sur un bouton, appui sur la touche entrée...), de transmettre ces nouvelles données et (via "templates.js") de modifier le visuel de la page pour l'utilisateur.
