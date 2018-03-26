@@ -3,12 +3,12 @@
 
 ***
 
-### Présentation de l'application
+### Présentation
 [- Présentation](https://github.com/FordLambert/P8-project-take-over/wiki/Pr%C3%A9sentation-de-l'application)
 
 ***
 
-### Fonctionnement de l'application
+### Architecture
 [- Fonctionnement général](https://github.com/FordLambert/P8-project-take-over/wiki/Fonctionnement-de-l'application)  
 [- Le Modèle](https://github.com/FordLambert/P8-project-take-over/wiki/Le-Mod%C3%A8le)  
 [- La Vue](https://github.com/FordLambert/P8-project-take-over/wiki/La-Vue)  
