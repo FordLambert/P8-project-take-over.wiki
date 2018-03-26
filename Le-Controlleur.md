@@ -7,3 +7,24 @@ Il va également pouvoir mettre à jour le nombre de todos ou bien modifier quel
 
 De fait, le fichier "controler.js" est le cœur de notre application. C'est ici que les instructions seront données avant d'être exécutée par la Vue et le Modèle.
 
+## API publique  
+[controller.js](https://github.com/FordLambert/P8-project-take-over/blob/master/step2%20-%20testing/js/controller.js)
+
+|méthode|description|
+|-------|-----------|
+|setView|initialise la vue|
+|showAll|récupère tout les todos via le Modèle et demande leur affichage par la Vue|
+|showActive|récupère les todos actifs via le Modèle et demande leur affichage par la Vue|
+|showCompleted|récupère les todos complétés via le Modèle et demande leur affichage par la Vue|
+|addItem|demander au Modèle l'ajout d'un nouveau todo|
+|editItem|fait passer la Vue en mode édition en ciblant un todo récupéré par le Modèle|
+|editItemSave|fait sortir la Vue du mode édition et demande au Modèle la mise à jour du todo correspondant|
+|editItemCancel|annule le mode edition|
+|removeItem|demande au Modèle la suppression d'un todo|
+|removeCompletedItems|demande au Modèle la suppression de tout les todos complétés|
+|toggleComplete|demande au Modèle de modifier un todo en "complété" ou "non complété" puis demande la mise à jour de la Vue|
+|toggleAll|demande au Modèle la mise à jour de tout les todos en "complétés ou "non complétés"|
+|_updateCount|demande le nombre de todos au Modèle puis demande à la Vue la mise à jour des éléments de la page que cela impact|
+|_updateFilterState|met à jour le filtre des todos lors de la modifications de ceux-ci (puis apelle _filter)|
+|_filter|filtre les todos en fonction de la selection actuelle (tous, actifs uniquement, complétés uniquement)|
+
