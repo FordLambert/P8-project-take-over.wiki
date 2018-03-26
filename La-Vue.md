@@ -27,3 +27,11 @@ Par ailleurs, la vue va cibler certains éléments du Dom (le bouton "clear comp
 |_itemId|parse a DOM element's id and return it|
 |_bindItemEditDone|quitte le mode édition si l'on clique en dehors de la zone|
 |_bindItemEditCancel|quitte le mode édition si l'on appuie sur la touche echap|
+
+### [templates.js](https://github.com/FordLambert/P8-project-take-over/blob/master/step2%20-%20testing/js/template.js)
+
+|méthode|description|
+|-------|-----------|
+|show|retourne un ensemble d'éléments HTML sous forme de chaîne de caractère, les balises sont complétées avec le data passé en paramètre (titre, nom de classe...)|
+|itemCounter|retourne la chaîne de caractère "x item(s) left" en conjuguant item correctement selon le nombre de todos actifs|
+|clearCompletedButton|retourne une chaîne de caractères pour le bouton de suppression de todos terminés. Selon le cas (si nous avons des todos complets), la chaîne est soit vide soit contient le texte "clear completed"|
