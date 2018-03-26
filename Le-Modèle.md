@@ -21,4 +21,10 @@ Notre Modèle va quand à lui simplement appliquer les demandes du Controlleur s
 
 |méthode|description|
 |-------|-----------|
-|create|créé un todo avec un titre (ex: "Faire des pâtes")|
+|find|retourne un todo|
+|findAll|retourne la liste des todos actuellement stockée|
+|createRandomId|retourne un id aléatoire à la condition que celui-ci ne soit utilisé par aucun autre todo|
+|save|met à jour un todo selon le data passé en paramètre. Si aucun id n'est précisé un nouveau todo sera créé avec ce data|
+|remove|supprime un todo identifié grâce à son id|
+|drop|supprime le stockage local pour en recréer un nouveau|
+
