@@ -4,10 +4,14 @@ Dans les prochaines pages, j'appellerai par "todo(s)" les différentes taches à
 
 Cette application fonctionne avec un ensemble de fichier en JavaScript "pur" (comprenez sans framework ou librairie) organisés selon le modèle MVC (Modèle, Vue, Controlleur).
 
-Nous avons donc un Modèle "model.js" qui nous permettra de définir les méthodes de création et de mise à jour de nos todos en mémoire (dans "store.js"), une Vue "view.js" qui se chargera de surveiller les événements sur la page (clic sur un bouton, appui sur la touche entrée...), de transmettre ces nouvelles données et (via "templates.js") de modifier le visuel de la page pour l'utilisateur.
-Pour finir, le Contrôleur "controller.js" aura pour rôle de faire le lien entre le modèle et la vue et d'organiser leurs actions pour faire fonctionner l'application.
+Le modèle MVC consiste en la division de ses fichiers (ici JavaScript) selon le "travail" qu'ils auront à faire.  
+Le Modèle s'occupe du stockage des données, la Vue s'occupe de ce qui à un impact visuel pour l'utilisateur et le Controlleur fait le lien entre les deux et organise leurs actions pour faire fonctionner l'application.  
+Ce principe de division des tâches permet, de manière assez simple, d'obtenir un code organisé, lisible et donc plus facilement maintenable.
 
 ![mvc-schema](https://i.imgur.com/3sdHgNV.png)
+
+Nous avons donc un Modèle "model.js" qui nous permettra de définir les méthodes de création et de mise à jour de nos todos en mémoire (dans "store.js"), une Vue "view.js" qui se chargera de surveiller les événements sur la page (clic sur un bouton, appui sur la touche entrée...), de transmettre ces nouvelles données et (via "templates.js") de modifier le visuel de la page pour l'utilisateur.
+Pour finir, le Contrôleur "controller.js" aura pour rôle de faire le lien entre le modèle et la vue et d'organiser leurs actions pour faire fonctionner l'application.
 
 L'ensemble des méthodes de ces fichiers est initialisé par "app.js" qui, à sa création, génère une instance de chaque.
 On peut également constater que le code respectif de ces fichier est englobé dans une fonction anonyme appelée immédiatement. Le grand avantage de ceci étant de s'assurer que les méthodes concernées ne seront pas globales et ne pourront pas être appelées de "n'importe ou" sur la page.
