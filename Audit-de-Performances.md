@@ -22,7 +22,7 @@ L’impact de cette librairie est trop important au vue du peu d’utilisation q
 Afin de pallier les problèmes précédemment évoqués et au vu du scope fonctionnel de l’application, l’utilisation direct  du langage JavaScript (et non d’une librairie) serait à privilégier et constituerait une piste d’optimisation, comme c’est actuellement le cas dans notre application.  
 Pour équilibrer un poid de script final hypothétiquement conséquent, compresser le fichier minifié permettrait également de gagner en temps de chargement.
 
-Les boutons sociaux (pour partager l’application), sont inclus dans la page grâce à des balises iframes. Cette solution entraîne plusieurs problèmes, aussi bien de performance que de sécurité, les réseaux sociaux en question offrent désormais la possibilité d’ajouter ces boutons avec un simple lien cliquable et un script asynchrone bien plus léger.
+Les boutons sociaux (pour partager l’application), sont inclus dans la page grâce à des balises iframes. Cette solution entraîne une baisse des performances, les réseaux sociaux en question offrent désormais la possibilité d’ajouter ces boutons avec un simple lien cliquable et un script asynchrone bien plus léger.
 
 En regardant les autres ressources, on peut également constater que de nombreuses images d’icônes sont chargées de manière séquentielle.  
 Les rassembler sous forme de sprite permettrait d'alléger le poid total et réduirait le nombre de requêtes envoyées par la page. Par ailleurs, une planche de sprite est bien présente mais contient de nombreuses icônes non utilisés sur la page, bien que léger, cela représente tout de même un poid de chargement inutile pour l’application.
