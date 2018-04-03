@@ -12,7 +12,7 @@
 [- Fonctionnement général](https://github.com/FordLambert/P8-project-take-over/wiki/Fonctionnement-de-l'application)  
 [- Le Modèle](https://github.com/FordLambert/P8-project-take-over/wiki/Le-Mod%C3%A8le)  
 [- La Vue](https://github.com/FordLambert/P8-project-take-over/wiki/La-Vue)  
-[- Le Contrôleur](https://github.com/FordLambert/P8-project-take-over/wiki/Le-Controlleur)  
+[- Le Contrôleur](https://github.com/FordLambert/P8-project-take-over/wiki/Le-Contrôleur)  
 [- Les Tests](https://github.com/FordLambert/P8-project-take-over/wiki/Les-tests)  
 
 ***
