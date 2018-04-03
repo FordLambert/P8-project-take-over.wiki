@@ -14,15 +14,15 @@ Notre Modèle va quand à lui simplement appliquer les demandes du Contrôleur s
 |read|publique|retourne un todo grâce à son id|
 |update|publique|met à jour un todos grâce à son id, nécessite également les données à mettre à jour|
 |remove|publique|supprime un todo grâce à son id|
-|removeAll|publique|supprime tout les todos du stockage|
-|getCount|publique|Retourne le nombre de todos actuellement stocké|
+|removeAll|publique|supprime tous les todos du stockage|
+|getCount|publique|retourne le nombre de todos actuellement stocké|
 
 ### [store.js](https://github.com/FordLambert/P8-project-take-over/blob/master/step2%20-%20testing/js/store.js)
 
 |méthode|visibilité|description|
 |-------|----------|-----------|
 |find|publique|retourne un todo|
-|findAll|publique|retourne la liste des todos actuellement stockée|
+|findAll|publique|retourne la liste des todos actuellement stockés|
 |createRandomId|publique|retourne un id aléatoire à la condition que celui-ci ne soit utilisé par aucun autre todo|
 |save|publique|met à jour un todo selon le data passé en paramètre. Si aucun id n'est précisé un nouveau todo sera créé avec ce data|
 |remove|publique|supprime un todo identifié grâce à son id|
